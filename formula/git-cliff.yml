@@ -1,5 +1,5 @@
 summary: A highly customizable Changelog Generator that follows Conventional Commit specifications
 webpage: https://github.com/orhun/git-cliff
-version: 2.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/git-cliff-2.7.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 9c54a3f2edd080390c41e6a28ef007b1b41d59c03cbaa2a5fee91927ced443d1
+version: 2.14.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/git-cliff-2.14.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: d72c01ce3e602f4da8f1624714013eea9f464e3b283a97a28e32cc555c7f7922

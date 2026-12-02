@@ -1,0 +1,5 @@
+summary: A high-performance multi-threaded malloc() implementation
+webpage: https://github.com/gperftools/gperftools
+version: 2.19.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libtcmalloc-2.19.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: b7f8b6cf008b1f38cd39db76b7154be75e32e0fb21a1a8f564a2d74198345e52

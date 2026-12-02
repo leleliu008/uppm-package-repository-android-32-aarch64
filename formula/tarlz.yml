@@ -1,5 +1,5 @@
 summary: A massively parallel (multi-threaded) combined implementation of the tar archiver and the lzip compressor
 webpage: https://www.nongnu.org/lzip/tarlz.html
-version: 0.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/tarlz-0.25-android-32-arm64-v8a.release.tar.xz
-bin-sha: 72c46810177bbc9e8f7a7a1b5e416f421adbf96f4529e2cbf76ef2ef8e88e619
+version: 0.33
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/tarlz-0.33-android-32-arm64-v8a.release.tar.xz
+bin-sha: 3101358c387eecb20ca10403921a30e236fd4e3321640120533851a2c112f84e

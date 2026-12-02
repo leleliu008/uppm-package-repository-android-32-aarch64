@@ -1,5 +1,5 @@
 summary: A command-line DNS client for humans
 webpage: https://doggo.mrkaran.dev/
-version: 0.5.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/doggo-0.5.7-android-32-arm64-v8a.release.tar.xz
-bin-sha: 843b756ebe2f948358b22237e30da0d98eb13bee6d523eb920ede95ee1f6d40c
+version: 1.4.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/doggo-1.4.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: 28b2144811c503297355c00c618ac1de13347d9b56c58f68700947b26ad1993b

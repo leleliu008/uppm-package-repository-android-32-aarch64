@@ -1,5 +1,5 @@
 summary: A text shaping engine. It primarily supports OpenType, but also Apple Advanced Typography
 webpage: https://github.com/harfbuzz/harfbuzz
-version: 10.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libharfbuzz-10.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 1a21a49523c0416e05c1ec5610a5cce4245c940a466edca15dc1144fa66f2672
+version: 15.2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libharfbuzz-15.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 0fe738fa4182dad24766d27f45105a817480f4df800821886834ff3a8bf7047d

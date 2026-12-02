@@ -1,5 +1,5 @@
 summary: Swiss army knife for Debian repository management
 webpage: https://www.aptly.info/
-version: 1.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/aptly-1.5.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 00e7a84d413ad03f8d2f82502152958222a0179940a7f355e0ab69500cb7adc3
+version: 1.6.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/aptly-1.6.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 906a7958d9683996715cd39aaf0b914530a0bec88a61193e6be85816477cc099

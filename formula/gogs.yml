@@ -1,5 +1,5 @@
 summary: Go git service
 webpage: https://gogs.io
-version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/gogs-0.13.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 006d6d31b65af8391888064972c02ca6205319e4c8de0051a2da2b7f78a979a8
+version: 0.14.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gogs-0.14.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: c3e5b6d1f18e02d7e433b52fa562bf808c8934254bd717e874bfabdde834ea8d

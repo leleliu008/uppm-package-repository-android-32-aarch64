@@ -1,5 +1,5 @@
 summary: Unified tool to manage your Rancher server
 webpage: https://github.com/rancher/cli
-version: 2.8.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/rancher-2.8.4-android-32-arm64-v8a.release.tar.xz
-bin-sha: c8e444ad169cb840e423216ca0a7953d75836259ad6a52004d6d053a75282fd1
+version: 2.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/rancher-2.15.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 2e90c412b45ca9aa8e362d4d7af5bb648adcfa235c30c09cc7cc5bb8fb1e7bfb

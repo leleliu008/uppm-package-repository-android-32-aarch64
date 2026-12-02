@@ -1,5 +1,5 @@
-summary: TCP connect to the given IP/port combo
+summary: A cross-platform ping program using TCP instead of ICMP
 webpage: https://github.com/mkirchner/tcping
 version: 2.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/tcping-2.1.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: b4056de48bc151348c78d78cdc8e1fd6777dc222d77fd61b1abd24a3d1b73e8f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/tcping-2.1.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 7b6173f38db7832a251855983883d66f8df787b6fe736217a0fd41e97d0fdb7f

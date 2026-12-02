@@ -1,5 +1,5 @@
 summary: A shell parser, formatter, and interpreter with bash support written in golang
 webpage: https://github.com/mvdan/sh
-version: 3.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/gosh-3.4.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: da141c2dd2dd4fd828807e17f1ca8d87dc5da51012f2569741ffec9f704859c9
+version: 3.14.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gosh-3.14.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: b650c2e6beae1b6e4a64b9b1a2de20e77363201ca89c65e05f944061df2115a1

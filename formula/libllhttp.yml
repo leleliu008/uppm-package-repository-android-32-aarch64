@@ -1,0 +1,5 @@
+summary: http_parser replacement
+webpage: https://llhttp.org/
+version: 9.4.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libllhttp-9.4.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: bf9feb5da9186a608102d8d4eafe309b16892ade7691583a967e01f3af41adf6

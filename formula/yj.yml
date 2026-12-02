@@ -1,0 +1,5 @@
+summary: CLI to convert between YAML, TOML, JSON and HCL
+webpage: https://github.com/sclevine/yj
+version: 5.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/yj-5.1.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: ffac3a037d94948cfc573cf7df0e1ede8b337f15c478e4fb0473b690a921acdf

@@ -1,5 +1,5 @@
 summary: A portable, simple and extensible logging library for C++
 webpage: https://github.com/SergiusTheBest/plog
-version: 1.1.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/plog-1.1.10-android-aarch64.release.tar.xz
-bin-sha: a452f9961e0e5d3727db1657612c43a16f818e91fc444555ede4daa82ed7623c
+version: 1.1.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/plog-1.1.11-android-aarch64.release.tar.xz
+bin-sha: b1e0071618e06cb0609a3515b39f7d2b250dac29be0ba741c4dd5350e7e48a71

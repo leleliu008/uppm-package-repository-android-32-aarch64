@@ -1,5 +1,5 @@
 summary: Wrapper around ripgrep that adds multiple rich file types
 webpage: https://github.com/phiresky/ripgrep-all
-version: 0.10.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/ripgrep-all-0.10.6-android-32-arm64-v8a.release.tar.xz
-bin-sha: 5e51461d136a09906da9d7fd6b0bc01acb37148579407c0762079dced946235e
+version: 0.10.10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ripgrep-all-0.10.10-android-32-arm64-v8a.release.tar.xz
+bin-sha: ac213d3e374a70b6e6655ce2f21342b8dd32b6583ce5b5d093c79686956b2305

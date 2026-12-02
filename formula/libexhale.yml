@@ -1,5 +1,5 @@
 summary: Open source xHE-AAC encoder
 webpage: https://gitlab.com/ecodis/exhale
-version: 1.1.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libexhale-1.1.9-android-32-arm64-v8a.release.tar.xz
-bin-sha: 8199fd52ee23fb26d5382b6ea2463c4ecb68e71c9927f34f0069bf7d4908dd17
+version: 1.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libexhale-1.2.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: fb2728a3adb489860165a12f87251d36f78fd1888d8e851b5ccd50c2486397a7

@@ -1,5 +1,5 @@
 summary: Free lossless audio codec
 webpage: https://xiph.org/flac/
-version: 1.4.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libflac-1.4.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2799bb87adc62244840a551a665cfac21fa6307b9ddc969e12fab9f351afdad0
+version: 1.5.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libflac-1.5.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: d529fabe9db7998cedd038542a8ff722dc7f49bad29d64f406e47b47feee30fe

@@ -1,5 +1,5 @@
 summary: Basis Universal GPU texture codec command-line compression tool
 webpage: https://github.com/BinomialLLC/basis_universal
-version: 1.16.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/basis_universal-1.16.4-android-32-arm64-v8a.release.tar.xz
-bin-sha: dc717619ed622cc6a428d2afdd7d2dd89292009c6bf9bc33539aa23ea7ebf2de
+version: 2.50
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/basis_universal-2.50-android-32-arm64-v8a.release.tar.xz
+bin-sha: 42a2dc334c490efe9707134320b10fb7b9adeba5e376e3673d0f15fa97bebaaf

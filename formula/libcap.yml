@@ -1,5 +1,5 @@
 summary: Linux Capability Library
-webpage: https://git.kernel.org/pub/scm/libs/libcap/libcap.git
-version: 2.70
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libcap-2.70-android-32-arm64-v8a.release.tar.xz
-bin-sha: a1b5105e2a2fed4a5eb8ec7558ebf0afe6aadcd7449c947ed3fd6237bcbcd02f
+webpage: https://mirrors.edge.kernel.org/
+version: 2.78
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libcap-2.78-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6a9c9f7e164d3542cf7b6bc01d05b0ed8098d1a690087921db0920d2c325cd43

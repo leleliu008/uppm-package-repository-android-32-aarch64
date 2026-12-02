@@ -1,5 +1,5 @@
 summary: A simple .ini file parser in C
 webpage: https://github.com/benhoyt/inih
-version: r58
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/inih-r58-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2585b9aa3830b2d3207713a7b073fb893de2422ac442b3b5d985e05d454c736e
+version: r63
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/inih-r63-android-32-arm64-v8a.release.tar.xz
+bin-sha: bdeb491fda41445c5b2ce5b2904eb59b328648de3e17bed85d627743fb20ae96

@@ -1,5 +1,5 @@
 summary: Extremely fast non-cryptographic hash algorithm
 webpage: https://github.com/Cyan4973/xxHash
-version: 0.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libxxhash-0.8.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 315d916c4f25cb5018798dcfe702353167a64fcaa235e144f603537a619aae5d
+version: 0.8.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libxxhash-0.8.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: 2296b567c919a0fc73b432d50303729f1c0c93ec93299be18dbe83c5f7371c1d

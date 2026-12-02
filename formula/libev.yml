@@ -1,5 +1,5 @@
 summary: Asynchronous event library
 webpage: http://software.schmorp.de/pkg/libev.html
 version: 4.33
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libev-4.33-android-32-arm64-v8a.release.tar.xz
-bin-sha: 5db3dcfcc7ce2c351c3263cf1411bbb0a9e15963e021cde166678653069697d8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libev-4.33-android-32-arm64-v8a.release.tar.xz
+bin-sha: ed64c49975f9a95a8ef36d1d4ae0fc33765d30d52221d803cdb43b977d28deb2

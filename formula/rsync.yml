@@ -1,5 +1,5 @@
-summary: Utility that provides fast incremental file transfer
+summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
-version: 3.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/rsync-3.4.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: e0605fc0667b2c5168b85d9eb13a3a5105cb0581862e7b9ceed5082e65e583f6
+version: 3.5.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/rsync-3.5.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: f7b8d83b44cc0e5ac58986a4e67f5dce7c59879f70c43d481258f9c0a845fffe

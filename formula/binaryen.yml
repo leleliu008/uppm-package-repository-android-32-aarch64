@@ -1,5 +1,5 @@
 summary: Compiler infrastructure and toolchain library for WebAssembly
 webpage: https://webassembly.org/
-version: 117
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/binaryen-117-android-32-arm64-v8a.release.tar.xz
-bin-sha: 979d29d743d669006fd54f50fb167fb317cb1039d0792c02333c402505bdb61c
+version: 133
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/binaryen-133-android-32-arm64-v8a.release.tar.xz
+bin-sha: fd58ec5fee60d4c75d6f4fdc7aeb3b1373bafa6ed3dede6df39c4f2833833ddf

@@ -1,5 +1,5 @@
 summary: Command-line client for WebSockets
 webpage: https://github.com/vi/websocat
-version: 1.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/websocat-1.13.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 9ac296c30289060f093d1cbb830d9593241cac0c985678ff4d4dc1ab0657e184
+version: 1.14.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/websocat-1.14.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: bb194f31bade5387c04b6ec3a1322d233e3f66204c46950e73baa6dd2119d0b1

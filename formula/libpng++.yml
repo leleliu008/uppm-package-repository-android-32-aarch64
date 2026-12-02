@@ -1,5 +1,5 @@
 summary: C++ wrapper for libpng library
 webpage: https://www.nongnu.org/pngpp/
 version: 0.2.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libpng++-0.2.10-android-aarch64.release.tar.xz
-bin-sha: b27163d0eee4ae47fd8da257d44fe2359df1b5e4729f8e5d5bc160a997c7f7b0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libpng++-0.2.10-android-aarch64.release.tar.xz
+bin-sha: c245c89fae29c4d5f061ce39c6638c0754852cbfffe6bef7870bd4a6604f5b91

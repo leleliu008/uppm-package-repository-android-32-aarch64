@@ -1,5 +1,5 @@
 summary: A command-line tool to create a hex dump of a given file or standard input
 webpage: https://www.vim.org/
-version: 9.1.0500
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/xxd-9.1.0500-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2e815c6ec393cecdbc149097990baddd85fdeadb8fe70d7b033a1d1e538fca32
+version: 9.2.1393
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/xxd-9.2.1393-android-32-arm64-v8a.release.tar.xz
+bin-sha: d2dbd926ea39902cb1d3c6a045a2cbecd45575b1ad6818de4ca91c0187a31b2a

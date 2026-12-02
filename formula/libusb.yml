@@ -1,5 +1,5 @@
-summary: A C library that provides generic access to USB devices
+summary: C library that provides generic access to USB devices
 webpage: https://libusb.info
-version: 1.0.27
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libusb-1.0.27-android-32-arm64-v8a.release.tar.xz
-bin-sha: 9dd6a4581a32f6a36f1736475908323baf8fbf59ec519bfb7dbea8ad486dddb7
+version: 1.0.30
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libusb-1.0.30-android-32-arm64-v8a.release.tar.xz
+bin-sha: 7b0c5bcf71e80c48ce489b6089c40f6c6dcb64c53234ea91e79f6d8e7e6b7b6f

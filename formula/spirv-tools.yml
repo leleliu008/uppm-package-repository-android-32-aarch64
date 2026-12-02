@@ -1,0 +1,5 @@
+summary: API and commands for processing SPIR-V modules
+webpage: https://github.com/KhronosGroup/SPIRV-Tools
+version: 1.4.363.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/spirv-tools-1.4.363.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 11a12c86f36f961dce7b8491905118d3c7981f59298f494efcb345ba2ee77aec

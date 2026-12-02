@@ -1,5 +1,5 @@
 summary: A lightweight and portable command-line YAML processor
 webpage: https://mikefarah.gitbook.io/yq
-version: 4.45.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/yq-4.45.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 55d7609b1cf97b55c9361d964a1c9e5a01dfa5ced74f292a72c0d846070e40e4
+version: 4.54.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/yq-4.54.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 97a665f49ba0b09fbd3c9a625ddac2a70b8c1c68aef583ae8c99f32abaecd0e9

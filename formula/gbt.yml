@@ -1,5 +1,5 @@
 summary: Highly configurable prompt builder for Bash and ZSH written in Go
 webpage: https://github.com/jtyr/gbt
 version: 2.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/gbt-2.0.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: ea6ad9e6aff180c488e85b01767ae49cefc1f032c3af5a29394b0b46dce258c3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gbt-2.0.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: bf435b597fe71bc0ad3f4b0654e70e4fb9271a01808390a39624200808225390

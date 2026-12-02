@@ -1,0 +1,5 @@
+summary: A cargo subcommand that generates Debian packages from information in Cargo.toml
+webpage: https://github.com/kornelski/cargo-deb
+version: 3.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/cargo-deb-3.8.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 13c7da09946577eeca4f535a5eeb3c816f6f5c60f1413f552c9a48667652955b

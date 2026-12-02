@@ -1,5 +1,5 @@
 summary: live video streaming server in golang
 webpage: https://github.com/gwuhaolin/livego
-version: 0.0.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/livego-0.0.15-android-32-arm64-v8a.release.tar.xz
-bin-sha: adfae22a63ce5c8c9ff6d81382a63a99ed1d1c138cd7d4bff382be35320c2b0d
+version: 0.0.20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/livego-0.0.20-android-32-arm64-v8a.release.tar.xz
+bin-sha: 663d8398d299effc311cfebefa0c2cf9908f5d43c4bb4dfd184726a9d604ac94

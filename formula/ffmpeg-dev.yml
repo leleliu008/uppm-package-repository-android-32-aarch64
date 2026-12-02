@@ -1,5 +1,5 @@
 summary: A complete, cross-platform solution to record, convert and stream audio and video
 webpage: https://ffmpeg.org/
-version: 7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/ffmpeg-dev-7.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: fd9364a97ac130c9ecdf2560f35358442d6baacc7a735221fbacd674dd4ebd1d
+version: 9.0.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ffmpeg-dev-9.0.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6dfddc1ca79cc4a9f91f2eaea29ad38a3768d90b4ed088e0a0d7ced60a0a975f

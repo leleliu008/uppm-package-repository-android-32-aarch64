@@ -1,5 +1,5 @@
 summary: A packrat parser generator for C
 webpage: https://github.com/arithy/packcc
-version: 2.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/packcc-2.0.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 523614dcbb6b681de20d43d6ef179f40d072ce01431267a2b1b663fdd84589c5
+version: 3.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/packcc-3.1.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: aa94647a2c2a363e0b9b3437e561cd222c190be7ccfba41a960ee4adc1671cee

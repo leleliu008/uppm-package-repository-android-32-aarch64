@@ -1,5 +1,5 @@
 summary: A command-line option parsing utility
-webpage: https://github.com/util-linux/util-linux
-version: 2.40.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/getopt-2.40.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 339545a1860c7b3a8b286acd67200bef418ee62606fb7bb8170c3cc243a887b2
+webpage: https://mirrors.edge.kernel.org/
+version: 2.42.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/getopt-2.42.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: 9801a26684219213c551d031a04a75bdd17ffd531963f7f8f8ba09a42b8850b1

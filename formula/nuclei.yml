@@ -1,5 +1,5 @@
 summary: HTTP/DNS scanner configurable via YAML templates
 webpage: https://nuclei.projectdiscovery.io/
-version: 3.3.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/nuclei-3.3.8-android-32-arm64-v8a.release.tar.xz
-bin-sha: c814cd75d5983c36d6a18e22d86ee88602977266218a3664e866cadf285414d7
+version: 3.11.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/nuclei-3.11.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: ebe64d10be64ed8340fa7516b60210c54c85195f7a44fba8c0362f9a8dd07991

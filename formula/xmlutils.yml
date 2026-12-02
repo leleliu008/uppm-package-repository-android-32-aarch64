@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
-webpage: http://xmlsoft.org
-version: 2.13.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/xmlutils-2.13.5-android-32-arm64-v8a.release.tar.xz
-bin-sha: dbfff5269f904d56724fe788f5f726cc489c3e19c8ee2cec70cc0e9de7f200be
+webpage: https://gitlab.gnome.org/GNOME/libxml2
+version: 2.15.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/xmlutils-2.15.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: 8f7e62720c0c2cfdefb82cc27050fe5b38e5071592856ee0ee3a8dd0a536a253

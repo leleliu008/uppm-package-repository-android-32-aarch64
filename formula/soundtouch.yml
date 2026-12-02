@@ -1,0 +1,5 @@
+summary: Audio processing library
+webpage: https://www.surina.net/soundtouch/
+version: 2.3.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/soundtouch-2.3.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 7f3cf702bba3c47caf41e52ecfac2b0ed2078d090f9021977fee054ca1046ba6

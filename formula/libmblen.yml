@@ -1,5 +1,5 @@
 summary: get number of bytes in a character
 webpage: https://pubs.opengroup.org/onlinepubs/9699919799/functions/mblen.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/libmblen-1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 666d5e5cd318d245e92a1f05cdb482844e4aa4aaac254bf62d0f6e8754161f4f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libmblen-1-android-32-arm64-v8a.release.tar.xz
+bin-sha: db5d523d481b6edcb02512aa2d39a061fcf8107e6ab3db55902c0f6389b5b904

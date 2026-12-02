@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
-version: 3.7.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/bsdtar-3.7.7-android-32-arm64-v8a.release.tar.xz
-bin-sha: 732b9f560abfd9e6b450e0bec9fbc88c597b4aa2a598feaa2aae881bf1512d91
+version: 3.8.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/bsdtar-3.8.11-android-32-arm64-v8a.release.tar.xz
+bin-sha: 9c990edf5efded38908939e28efb412789c6cfc3031841e5edab3232e9630c97

@@ -1,5 +1,5 @@
 summary: RT Topology Library
-webpage: https://git.osgeo.org/gitea/rttopo/librttopo
+webpage: https://deb.debian.org/
 version: 1.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/librttopo-1.1.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 760ea363ee80fbaf408bccc11900f276d219701fe01941d6a37ddc657729114d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/librttopo-1.1.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: df1f7fd7e936ff96ad862304385f91ff80c887641d44716c77e80fa064957954

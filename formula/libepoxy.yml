@@ -1,0 +1,5 @@
+summary: Library for handling OpenGL function pointer management
+webpage: https://gitlab.gnome.org/GNOME/libepoxy
+version: 1.5.10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libepoxy-1.5.10-android-32-arm64-v8a.release.tar.xz
+bin-sha: c93b79f5a0ab9d706b12dc554f2a31712f19ec460e2ad1099c78d59341619a8c

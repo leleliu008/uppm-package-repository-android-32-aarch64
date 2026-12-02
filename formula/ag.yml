@@ -1,5 +1,5 @@
 summary: A fast code-searching tool similar to ack
 webpage: https://github.com/ggreer/the_silver_searcher
 version: 2.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/ag-2.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 801688501c6c8119d5dabd1dbca2d86bad55ed20c55874b25435ba5a27239148
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ag-2.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4c7c59adfa36507b86e38b7ddcd89d39fd8b875adeea06fca19368e4655bc6ef

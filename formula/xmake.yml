@@ -1,5 +1,5 @@
 summary: A cross-platform build utility based on Lua
 webpage: https://xmake.io/
-version: 2.9.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2025.01.29/xmake-2.9.7-android-32-arm64-v8a.release.tar.xz
-bin-sha: ca69f7abdfd712f4e45b557cc00f2ba2f2eef850cc4dabe3d5d4de8c4242c314
+version: 3.1.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/xmake-3.1.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: 08ca5454bf6ec40be5ecda968361bd06309e248b0566866889d6fbb5671b3806
