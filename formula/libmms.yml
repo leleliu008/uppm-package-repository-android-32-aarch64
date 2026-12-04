@@ -1,5 +1,5 @@
 summary: Library for parsing mms and mmsh network streams
 webpage: https://sourceforge.net/projects/libmms/
 version: 0.6.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libmms-0.6.4-android-32-arm64-v8a.release.tar.xz
-bin-sha: c13070d13482f4073199b332be107c91d7786e707d9af8769cf623d2e420e2c7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libmms-0.6.4-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4d1972505cb269ad8ae2a2408d7bafe765ae31c7b73cae42b0ef7ae6939fe27c

@@ -1,5 +1,5 @@
 summary: A shell extension to navigate your filesystem faster
 webpage: https://github.com/ajeetdsouza/zoxide
 version: 0.10.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.2/zoxide-0.10.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 34545f15afa7260e49d0051e502dc21f349f49fd148d30790b80cedb64262c96
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.2/zoxide-0.10.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: d98a69df5b5d0062c5eed7a668c48750e32ba0563c746cce5369c0f2a7b9a915

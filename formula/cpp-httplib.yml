@@ -1,5 +1,5 @@
 summary: C++ header-only HTTP/HTTPS server and client library
 webpage: https://github.com/yhirose/cpp-httplib
-version: 0.67.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/cpp-httplib-0.67.0-android-aarch64.release.tar.xz
-bin-sha: 463de441ae4a020611d7b43de66a2eb5ed0c82480a08940a1274f0e36c82a627
+version: 0.69.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/cpp-httplib-0.69.0-android-aarch64.release.tar.xz
+bin-sha: aee1821d3e47f475459e388eaaf94e39eebca03302556a747ccaef1fe7d15a5d

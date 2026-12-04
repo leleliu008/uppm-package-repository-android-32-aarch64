@@ -1,5 +1,5 @@
 summary: A command-line tool for transferring data from/to an HTTP, HTTPS or FTP server
 webpage: https://curl.se/
 version: 8.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/curl-8.23.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2edf29fcc1e796b0b73793e942c50bdc77cd991d136c62d7e31831999bbac1eb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/curl-8.23.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 211d19203d850d1400d8e307d3dafcadb8d05bb5d35a9ae1c3181c34ba1089cb

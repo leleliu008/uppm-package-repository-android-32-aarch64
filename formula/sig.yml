@@ -1,5 +1,5 @@
 summary: Interactive grep (for streaming)
 webpage: https://github.com/ynqa/sig
 version: 0.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/sig-0.3.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: dbed3ca7de91a68f6c79416690579d77024b51cf511837af8e498b97edc2a093
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/sig-0.3.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 3ad08639c67e017aa9da8931f27289482cf3f46d56bf223524d3dcd437c26c3a

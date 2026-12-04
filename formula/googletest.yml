@@ -1,5 +1,5 @@
 summary: C++ Testing and Mocking Framework by Google
 webpage: https://github.com/google/googletest
 version: 1.18.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/googletest-1.18.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: ad40b0528712087542b53a1267531b22325ebc32e9bd0755a3c59dddb1cabba3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/googletest-1.18.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 703e03f8982bc820252bd8a011ccfa36cfa2df0d493ee57195071296f842c1ed

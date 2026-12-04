@@ -1,5 +1,5 @@
 summary: A free and open source distributed version control system with speed and efficiency
 webpage: https://git-scm.com/
 version: 2.56.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/git-2.56.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: c166ff6970a2ecb3c509c1e19be9e554a05188372e4ed85d78fe890913958270
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/git-2.56.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6a4db66db9d5ad9a84427fb0ae6228a66a2df4939a9668e872e6c43d3a9b17a2

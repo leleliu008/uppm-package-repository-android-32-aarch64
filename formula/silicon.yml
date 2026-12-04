@@ -1,5 +1,5 @@
 summary: A command-line tool to render your source code into a beautiful image
 webpage: https://github.com/Aloxaf/silicon
 version: 0.5.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/silicon-0.5.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 80280fbd9b7de673af1051edc9888b6d52c56361339a2a8c64d61f61bbe2ed09
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/silicon-0.5.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4fc1c5eb6f12b43b4899f9759cf5333dfe94fa6ee652c52ec6e216ffc291e1a3

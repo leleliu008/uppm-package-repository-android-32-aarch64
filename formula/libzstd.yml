@@ -1,5 +1,5 @@
 summary: A real-time compression library with high compression ratios
 webpage: https://facebook.github.io/zstd
 version: 1.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libzstd-1.6.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 6a23b23c8598d53f79946d13f2fb3253c10808700e84d0f20eb11d786f2d7d3c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libzstd-1.6.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6c6f722f66cfa99c82799ff10a68c1d7595ba065d8e4af8f87b7c7623aef2e17

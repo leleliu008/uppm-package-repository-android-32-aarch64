@@ -1,5 +1,5 @@
 summary: C library to render fonts
 webpage: https://freetype.org/
 version: 2.15.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libfreetype-2.15.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 49fc6e0b7114fb8783feee75fa8462a1f15573aeca6aa0439a515e4ffd2bc062
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libfreetype-2.15.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 431bb863cb292b5e522aaaf4ca2f8d9c94273a6afcd7a9cd93db26182979e70c

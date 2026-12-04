@@ -1,5 +1,5 @@
 summary: New zlib (gzip, deflate) compatible compressor
 webpage: https://github.com/google/zopfli
 version: 1.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.2/zopfli-1.0.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 02f0f7e23db66ec6b2660760d598f2e22262269d2dd9ae663cbcc7663f0df0a5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.2/zopfli-1.0.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: ed94f4eb9c8c47192c9a5f95b28661c6b82b8c64381c18847d905efc93cc07c5

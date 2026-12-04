@@ -1,5 +1,5 @@
 summary: An implementation of the Double Ratchet cryptographic ratchet
 webpage: https://gitlab.matrix.org/
 version: 3.2.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libolm-3.2.16-android-32-arm64-v8a.release.tar.xz
-bin-sha: 6bba60b08c1a57d1c5d660232be8b8d9f4b6c1c24a8cf79766263aedbfe3e8b7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libolm-3.2.16-android-32-arm64-v8a.release.tar.xz
+bin-sha: ff62ae1bbf7135f0c00cc3d421496c2ca1b5d6a8985236310e5605aff13529df

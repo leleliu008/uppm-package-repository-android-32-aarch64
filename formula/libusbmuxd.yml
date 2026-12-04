@@ -1,5 +1,5 @@
 summary: USB multiplexor library for iOS devices
 webpage: https://www.libimobiledevice.org
 version: 2.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libusbmuxd-2.1.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 9d4a3cea880be0a4a7c4c79e4937e044e5928cc727b8b2eeb174ca73adf77f4b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libusbmuxd-2.1.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: a1d9f1b2f1fd8360bf541eb7a11d087c5fbbda745ec78263545e99002318668c

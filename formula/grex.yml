@@ -1,5 +1,5 @@
 summary: A command-line tool for generating regular expressions from user-provided test cases
 webpage: https://github.com/pemistahl/grex
 version: 1.4.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/grex-1.4.6-android-32-arm64-v8a.release.tar.xz
-bin-sha: 9ecd285671f95a117536139630481ec32c07e6e9486a447145bbbe19bef2d482
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/grex-1.4.6-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6e6dba6efafa78c8ac691003bf4a2d75e39ce4fac0f2ee445e1b341a6dd4fc1e

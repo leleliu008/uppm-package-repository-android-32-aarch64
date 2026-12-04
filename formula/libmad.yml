@@ -1,5 +1,5 @@
 summary: MPEG audio decoder
 webpage: https://codeberg.org/tenacityteam/libmad
 version: 0.16.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libmad-0.16.5-android-32-arm64-v8a.release.tar.xz
-bin-sha: 7830d48c84cb5d43081df2992790c241fb9e0ff2e02e33336509c3596bbf2528
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libmad-0.16.5-android-32-arm64-v8a.release.tar.xz
+bin-sha: c04d70262327d5c2e2bad9aecde1fcaefa0ca77aa88a6a8a2bd02a6251a49d4a

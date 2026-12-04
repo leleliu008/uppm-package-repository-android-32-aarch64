@@ -1,5 +1,5 @@
 summary: line breaking and word breaking algorithms
 webpage: https://github.com/adah1972/libunibreak
 version: 8.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libunibreak-8.0.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 69a8f09a00cd2e7f2273dfa8e5c24045c35a07be7e35b1ce41cbe91c4d99f4a5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libunibreak-8.0.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: e0cf92f7a96448dff383dbeab0f2968b27c7e852c814b46f138602b20d9d0bca

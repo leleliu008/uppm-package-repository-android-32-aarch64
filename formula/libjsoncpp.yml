@@ -1,5 +1,5 @@
 summary: C++ library for interacting with JSON
 webpage: https://github.com/open-source-parsers/jsoncpp
 version: 1.9.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libjsoncpp-1.9.8-android-32-arm64-v8a.release.tar.xz
-bin-sha: 46e76b02f483ab1dd4a8864c2ad5226031df775eba3b548a5cd07f1444f311b1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libjsoncpp-1.9.8-android-32-arm64-v8a.release.tar.xz
+bin-sha: d0ba767a3fd849ba6b72b42383175855e31c95b805c6b9168ce1489413b62ff1

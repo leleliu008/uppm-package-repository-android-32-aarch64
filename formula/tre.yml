@@ -1,5 +1,5 @@
 summary: A modern alternative to the tree(1)
 webpage: https://github.com/dduan/tre
 version: 0.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/tre-0.4.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 4516ba1e662a52fba1472da14e29ee4ffeb4698f27f34da91d57729d9125e3e4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/tre-0.4.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 8f55d84df738837e3e7a6f31a67bc8c72a0a003a470edd141320adab53cf6b2d

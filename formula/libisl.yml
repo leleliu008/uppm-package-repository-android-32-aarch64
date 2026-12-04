@@ -1,5 +1,5 @@
 summary: Integer Set Library for the polyhedral model
 webpage: https://isl.gforge.inria.fr
 version: 0.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libisl-0.28-android-32-arm64-v8a.release.tar.xz
-bin-sha: 97510feba2780a26affd6bab363f3d062eab3c0fdce392c49f7b2791cc3b12a4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libisl-0.28-android-32-arm64-v8a.release.tar.xz
+bin-sha: fb7023f674c520d2621c3cd8d811500b74c55d01546d0624e5e690311e95acaa

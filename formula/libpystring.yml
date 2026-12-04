@@ -1,5 +1,5 @@
 summary: C++ functions matching the interface and behavior of python string methods with std::string
 webpage: https://github.com/imageworks/pystring
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libpystring-1.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 393d285524f4d1938ec16be5250321cd310bab0876bb7df3a9b8447beb12c699
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libpystring-1.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 9d87b39c9469133f0e80e66f9cfbd605421dd3d68a6b203a98191e0c06cc07c2

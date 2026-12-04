@@ -1,5 +1,5 @@
 summary: C/C++ seam carving library
 webpage: https://liblqr.wikidot.com/
 version: 0.4.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/liblqr-0.4.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 45c877f2eca668ad77118bb85d17ca00489a37dd53a34df22bb9c649f91e30e9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/liblqr-0.4.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: e5b722db8143cee3c33c3c390dcf68ec36f28d88e7b3f7f39ae5b67261ed1e38

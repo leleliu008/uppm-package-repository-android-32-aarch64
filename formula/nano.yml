@@ -1,5 +1,5 @@
 summary: Free (GNU) replacement for the Pico text editor
 webpage: https://www.nano-editor.org/
 version: 9.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/nano-9.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 7fcbd4b611b236c2d6db3bb518660cc182c85161113917e20e28d0869cfe7be2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/nano-9.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 32c31e1ffeebf444e34cda0dfd561d7f0c69a01de6ec62dc2cb69b3beec0b7b1

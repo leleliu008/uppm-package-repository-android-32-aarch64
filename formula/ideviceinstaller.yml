@@ -1,5 +1,5 @@
 summary: A command-line tool to manage apps on iOS devices
 webpage: https://www.libimobiledevice.org
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ideviceinstaller-1.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: b6a6479bf9908807dfc654a68f4c7294a5520d2fdb29435b114e5a4309f94b7c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/ideviceinstaller-1.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4cf5dce6165c8500d192057e98883aca51d1720182d4634231592e2388dbf894

@@ -1,5 +1,5 @@
 summary: High-level C binding for ZeroMQ
 webpage: http://czmq.zeromq.org/
 version: 4.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libczmq-4.2.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 25cf057d8edc64a4a90ee921a925d43785625f98ee0b610094006ca7b45393c5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libczmq-4.2.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: a4ada3dcdad320f90ba0ff2711114a6e011e7ac2afddf575a31a5992051af435

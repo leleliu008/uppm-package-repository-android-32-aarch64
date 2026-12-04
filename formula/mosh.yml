@@ -1,5 +1,5 @@
 summary: Remote terminal application
 webpage: https://mosh.org/
 version: 1.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/mosh-1.4.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 5a27e9c843fbe7055913e5ed02ecb718ded5e65d0555e176733c6a9d883638ca
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/mosh-1.4.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 3c0dcb6e60bd3095fe4e36553b1b1c07101a49ac7b232d66cabb29b86333d923

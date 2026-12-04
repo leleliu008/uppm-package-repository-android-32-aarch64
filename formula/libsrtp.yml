@@ -1,5 +1,5 @@
 summary: Implementation of the Secure Real-time Transport Protocol
 webpage: https://github.com/cisco/libsrtp
 version: 2.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libsrtp-2.8.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 7e83b8fe58991e251101cd8dd2f26cad7b2b3f5850e4e00a1de2c229ab9ec723
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libsrtp-2.8.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: ed2bcc57c651c21f62e501cc0196231d9e50b6e39575f1dc1e1b585a41f5d0e5

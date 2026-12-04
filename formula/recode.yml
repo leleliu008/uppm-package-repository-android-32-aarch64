@@ -1,5 +1,5 @@
 summary: Convert character set (charsets)
 webpage: https://github.com/rrthomas/recode
 version: 3.7.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/recode-3.7.17-android-32-arm64-v8a.release.tar.xz
-bin-sha: e9af1c8376cb57372b1057067786a643c7cb321f9bda14be0574495789045512
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/recode-3.7.17-android-32-arm64-v8a.release.tar.xz
+bin-sha: 2b20c3e46b95228b6362ce0a85c11ea743e626ececa3f892db7908d438fc62ec

@@ -1,5 +1,5 @@
 summary: Terminal JSON viewer
 webpage: https://fx.wtf
 version: 40.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/fx-40.0.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 53d880badbf4e4199638ab3eb833807e627255e7562f44dc8e8a0fa573564756
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/fx-40.0.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: e91e21b8dc3761a5a0620f59ebf6e80b230ced313976873111dc95b7435e4f8a

@@ -1,5 +1,5 @@
 summary: A portable C++ library for parallel programming developed by Intel
 webpage: https://github.com/uxlfoundation/oneTBB
 version: 2023.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libtbb-2023.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 6253170fa847dadb5380f9b5af227e9b28447536432c1263bf9dc84165d7a123
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libtbb-2023.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 19a86c10166d8c821b0d1bd5fda3d9b5db136cd82cfd56eb6de4608427b8d4ab

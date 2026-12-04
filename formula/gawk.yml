@@ -1,5 +1,5 @@
 summary: GNU awk utility
 webpage: https://www.gnu.org/software/gawk
 version: 5.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gawk-5.3.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: ed39b17ddb5c18c5323b8a8545766fa7830ae88e28f4fc4a94157f060b049218
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/gawk-5.3.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4300e42c7f12c2645b335ec5c56a7972dc6ebd545f65bb4cc9bd9d75acd53941

@@ -1,5 +1,5 @@
 summary: Not Too Bad TLS library
 webpage: https://www.gnupg.org/software/ntbtls/index.html
 version: 0.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ntbtls-0.3.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 68e2a4e96a96843f60d4349e24b7eeb9b60a1c0a193639501f0705380eb4154c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/ntbtls-0.3.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: ae197e69c7a24086c3bc789814430d66884ff5a0a7c390b5bd015720b58d06dd

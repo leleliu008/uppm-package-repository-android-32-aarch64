@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS Toolkit
 webpage: https://openssl-library.org/
-version: 4.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/openssl-4.1.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: bfbbad696c04172531fe7d696d88699da327dca000721016d6eab75c4e9c4649
+version: 4.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/openssl-4.1.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: ebb9eacffe05c0f7b3048cf4bdd81924566f191fd9305cc7650b4af0648f176c

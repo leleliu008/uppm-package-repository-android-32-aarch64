@@ -1,5 +1,5 @@
 summary: CPU INFOrmation library
 webpage: https://github.com/pytorch/cpuinfo
-version: 2026.11.26
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/cpuinfo-2026.11.26-android-32-arm64-v8a.release.tar.xz
-bin-sha: afe9353e22d0dfa397c25f1dc421e49926ef535bef9612b5032a585f152a945b
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/cpuinfo-2026.12.03-android-32-arm64-v8a.release.tar.xz
+bin-sha: 93214dbe16a41d7e1c5cb4b8909a51903877d57682954f71186458590e33a29f

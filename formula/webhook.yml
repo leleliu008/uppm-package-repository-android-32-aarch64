@@ -1,5 +1,5 @@
 summary: A HTTP server to execute shell commands
 webpage: https://github.com/adnanh/webhook
 version: 2.8.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/webhook-2.8.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 822a624e687e8955292a4190a053fdadd083baa59c6db652ca4778e0282c95cc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/webhook-2.8.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 321ee3b6f578276144da8c726a782b4c17ea6fa90e37448de802d2c8d9f21287

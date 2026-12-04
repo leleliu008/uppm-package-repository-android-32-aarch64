@@ -1,5 +1,5 @@
 summary: TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods
 webpage: https://github.com/Lifailon/lazyjournal
-version: 0.8.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/lazyjournal-0.8.7-android-32-arm64-v8a.release.tar.xz
-bin-sha: e263b36c97e421d9ec44d434e82a0d84e95c5aa6e0afdc69a4a550b2adc48f0e
+version: 0.8.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/lazyjournal-0.8.8-android-32-arm64-v8a.release.tar.xz
+bin-sha: 33800406303c1778b08d48e4910dd46ccfb26433244d4cc7623aaf46361887d7

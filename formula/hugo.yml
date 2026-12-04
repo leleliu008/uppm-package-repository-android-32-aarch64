@@ -1,5 +1,5 @@
 summary: A fast and flexible static site generator
 webpage: https://gohugo.io/
-version: 0.170.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/hugo-0.170.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: d845d291c0edf59b74adffa7c8a34ab2782bea2db51c671a15064f526a5ff438
+version: 0.171.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/hugo-0.171.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 75f83bbacad08a1d40feacd7a60d6d83cd560aafa9e319d2006d8c27de3e49f1

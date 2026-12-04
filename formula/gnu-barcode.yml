@@ -1,5 +1,5 @@
 summary: Convert text strings to printed bars
 webpage: https://www.gnu.org/software/barcode
 version: 0.99
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gnu-barcode-0.99-android-32-arm64-v8a.release.tar.xz
-bin-sha: 773c21275fdd04934abcc48556422ba965f57b08515904e2eec447e4a53816ba
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/gnu-barcode-0.99-android-32-arm64-v8a.release.tar.xz
+bin-sha: a92b40c43ef9db88bbe755829985373cbd5073614c85ec99ad25f9c108380c81

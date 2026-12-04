@@ -1,5 +1,5 @@
 summary: Multi-format archive and compression library
 webpage: https://www.libarchive.org/
 version: 3.8.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libarchive-3.8.11-android-32-arm64-v8a.release.tar.xz
-bin-sha: a0418dba21943cac82d75e9728796c6a7a02e85cabfbe208964ea3840edd04c3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libarchive-3.8.11-android-32-arm64-v8a.release.tar.xz
+bin-sha: f98d7657f78d08ebeb49504ccdac28611c6d92d0af77ce10a00ef3f35f0700b5

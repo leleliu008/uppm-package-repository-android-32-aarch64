@@ -1,5 +1,5 @@
 summary: A disk usage analyzer with an ncurses interface
 webpage: https://dev.yorhel.nl/ncdu
-version: 1.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/ncdu-1.23.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: f5a3d161267c2855d7acdb5aaa08dafed94d52c45b7c18db1a7c320db2d95f3d
+version: 1.24.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/ncdu-1.24.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 4fd2f688882e72ae2e3cd4bd0bf9f5542c1aca33f2800cabd336849312a297d7

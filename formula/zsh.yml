@@ -1,5 +1,5 @@
 summary: Z Shell
 webpage: https://www.zsh.org
 version: 5.9.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.2/zsh-5.9.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 753e8e85692e6af196914208166238357ea6e14cbbcdf18755c558005c5bc362
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.2/zsh-5.9.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: eaf2cbdc53c274b72f90278fe2bf3ff5c65cf56728cb2b5f502cd385591bd98e

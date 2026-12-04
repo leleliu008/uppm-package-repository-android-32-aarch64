@@ -1,5 +1,5 @@
 summary: C library for reading, creating, and modifying zip archives
 webpage: https://libzip.org/
 version: 1.12.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/libzip-1.12.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 08d09ef6df800fd1aaafa049c1164c53a334a6e5031d9a058a91909749f2f8de
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libzip-1.12.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 83cc14d2350d77285f6152a9587641084c5bc35eef23e85e667853990e74d0e9

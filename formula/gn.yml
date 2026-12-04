@@ -1,5 +1,5 @@
 summary: A meta-build system for generating build files for ninja
 webpage: https://gn.googlesource.com/gn
 version: 2345
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.02.1/gn-2345-android-32-arm64-v8a.release.tar.xz
-bin-sha: e1fc001a3c1cc5a2d6e9b0dbeaa6ac8f6fd885034bf3e70d9e42de8ae93d3d20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/gn-2345-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6b1ad85fdc24f61f8afb0d80722a05afa4cd7fbb33e8d31550250b0217f6c417
