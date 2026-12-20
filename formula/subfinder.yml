@@ -1,5 +1,5 @@
 summary: Subdomain discovery tool
 webpage: https://github.com/projectdiscovery/subfinder
 version: 2.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/subfinder-2.17.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 77ca7eb7061ca311cd98ae4af5a7e1545adaff7a66e0bc8cfff54a66cf083864
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/subfinder-2.17.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 41bd1b50f6de102f305482cb884eec1a9dbdd4e591b4d4dfde27acf71a3bc42e

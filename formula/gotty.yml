@@ -1,5 +1,5 @@
 summary: A simple command-line tool to share your terminal as a web application
 webpage: https://github.com/sorenisanerd/gotty
 version: 1.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/gotty-1.11.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 3d733012a1cef4bf69d943b9cc57d39e7ee70381e7fc8a034cb92330dbd1fb64
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/gotty-1.11.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 2b56e2753e8c4fa91e412df1252ac4a3a5ac8e1c0210b6fe0921c1a8200eecd6

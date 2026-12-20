@@ -1,5 +1,5 @@
 summary: A rewrite of GNU ls with lots of added features like colors, icons, tree-view, more formatting options, etc
 webpage: https://github.com/lsd-rs/lsd
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/lsd-1.2.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2f52bedfdc696cb12ad0e0348e8f1b89493e61f318fee08954d96eb729e2a552
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/lsd-1.2.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 1884d4cb647aaa7d96075cf89fe6f55eb48b1661acc4c4ab5e9ef69e9507b970

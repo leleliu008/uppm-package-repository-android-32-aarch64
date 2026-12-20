@@ -1,5 +1,5 @@
 summary: A powerful, enterprise-ready, open source web server with automatic HTTPS
 webpage: https://caddyserver.com/
 version: 2.11.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/caddy-2.11.9-android-32-arm64-v8a.release.tar.xz
-bin-sha: 272aa4f76a3d6b43c6207655a195ad099cc786dd0dfe6a9dcb8f4da0c7d6a705
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/caddy-2.11.9-android-32-arm64-v8a.release.tar.xz
+bin-sha: 91177b2a87b0ec74e75c53a2b993c32847ea4b0b3f532f68762242ecf88fcb08

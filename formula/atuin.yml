@@ -1,0 +1,5 @@
+summary: Improved shell history for zsh, bash, fish, nushell
+webpage: https://github.com/atuinsh/atuin
+version: 18.26.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/atuin-18.26.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: ffef7e8dbcd255e5e4c24a6e4a4caf4216fa73c895859311f5b580c5aa8cb6bc

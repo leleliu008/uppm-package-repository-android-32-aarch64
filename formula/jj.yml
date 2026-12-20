@@ -1,5 +1,5 @@
 summary: A git-compatible distributed version control system
 webpage: https://github.com/jj-vcs/jj
-version: 0.47.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/jj-0.47.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: f15a4302d676af8309e10599250f3f4ff534472cce38fea2913f750ebbb70d1b
+version: 0.48.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/jj-0.48.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: 95173260739c975e3867c84aca771ba82a052cea51e8361ed66068b4b0a94be7

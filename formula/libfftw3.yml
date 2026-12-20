@@ -1,5 +1,5 @@
 summary: C library for computing the Discrete Fourier Transform
 webpage: http://www.fftw.org
 version: 3.3.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libfftw3-3.3.11-android-32-arm64-v8a.release.tar.xz
-bin-sha: 1b1e315a99e15afbaaa1c9d3350aeffee25dbaa8b858b48abe4cd0daf56f339c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libfftw3-3.3.11-android-32-arm64-v8a.release.tar.xz
+bin-sha: eb2b1d25f1112e6aebb7b389fee4f539999c2eaeefe600f8f8b5294a79658468

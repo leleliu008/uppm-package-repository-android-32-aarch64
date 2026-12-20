@@ -1,5 +1,5 @@
 summary: A command-line tools for diff & patch
 webpage: https://github.com/sisong/HDiffPatch
 version: 5.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/hdiffpatch-5.1.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 342d76bf58d524494989b162aaffca1fbc0437bc22596c2b378fac9e7215f721
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/hdiffpatch-5.1.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 54a0cc86ff0ba67d5f9d903fe4d0dc23456d6f519608109282f40309ece1df49

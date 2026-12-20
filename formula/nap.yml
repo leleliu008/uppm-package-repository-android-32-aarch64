@@ -1,5 +1,5 @@
 summary: A code snippet manager for your terminal
 webpage: https://github.com/maaslalani/nap
 version: 0.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/nap-0.1.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 650b7aca993cbdfbd26f7c7416621a369b517d207cf5ee32950745f64cd8ebac
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/nap-0.1.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: ea0e38face0cd0aac692fa29f9f4c448b3333adb41da7bde136cdc90c717499e

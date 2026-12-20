@@ -1,5 +1,5 @@
 summary: langinfo.h and its implementation from android ndk source code
 webpage: https://pubs.opengroup.org/onlinepubs/9699919799/functions/nl_langinfo.html
-version: 2026.12.03
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/liblanginfo-2026.12.03-android-32-arm64-v8a.release.tar.xz
-bin-sha: d288a9f4cab5d9665c2210668b03635c21f1988550563fa795dc7ef5ef433e19
+version: 2026.12.19
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/liblanginfo-2026.12.19-android-32-arm64-v8a.release.tar.xz
+bin-sha: f7c77294bb0d48b81648c648d22871b399fb74abaeb589553dd8d2e62abc7070

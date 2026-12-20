@@ -1,5 +1,5 @@
 summary: Vorbis General Audio Compression Codec
 webpage: https://xiph.org/vorbis
 version: 1.3.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libvorbis-1.3.7-android-32-arm64-v8a.release.tar.xz
-bin-sha: 53ef996bbd58a14e7665b34ae666c82ddec0b0ac04cadb52a4d535b1f240fe94
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libvorbis-1.3.7-android-32-arm64-v8a.release.tar.xz
+bin-sha: 5ba2be40528541129c127b4898b8d4ae7196b8d93be07b732ec6bc8ef71b4d9b

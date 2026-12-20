@@ -1,5 +1,5 @@
 summary: Physics SDK
 webpage: https://bulletphysics.org/
 version: 3.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/bullet-3.25-android-32-arm64-v8a.release.tar.xz
-bin-sha: cde6f60b6012d8d590a933feb410b93b47ab2a545392c1655e1b68c757a380dd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/bullet-3.25-android-32-arm64-v8a.release.tar.xz
+bin-sha: 8ecb8007534a958f7285ad8e3e78b8d44e08a2b978ac62de49beab9031930a0b

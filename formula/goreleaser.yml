@@ -1,5 +1,5 @@
 summary: Deliver Go binaries as fast and easily as possible
 webpage: https://goreleaser.com/
-version: 2.20.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/goreleaser-2.20.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 68889d00e5539bf5fc3b0af2fa001c16abd009d31f11d33af50d247166c8e601
+version: 2.20.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/goreleaser-2.20.6-android-32-arm64-v8a.release.tar.xz
+bin-sha: eeca3cea83216f27dd445d56953761d35b4ad9bfeb7854e6fa185e46eeed6f2d

@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/cmake-3.31.12-android-32-arm64-v8a.release.tar.xz
-bin-sha: cd2a67f0e9e475e31ce72d9ba64e7d054e611751695fee466b16bec752c2cf73
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/cmake-3.31.12-android-32-arm64-v8a.release.tar.xz
+bin-sha: 6e8490d69d46a6efaaa7e9c13f831cdbde659751653e1564e36abbf3da3774f9

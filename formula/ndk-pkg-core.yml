@@ -1,5 +1,5 @@
 summary: core utils for ndk-pkg
 webpage: https://github.com/leleliu008/ndk-pkg
-version: 2026.12.03
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/ndk-pkg-core-2026.12.03-android-32-arm64-v8a.release.tar.xz
-bin-sha: f49a260b1cd79a0c375f88c769f65cb82f7a4e7bfe6f30a96d3bfd8113361311
+version: 2026.12.19
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/ndk-pkg-core-2026.12.19-android-32-arm64-v8a.release.tar.xz
+bin-sha: 306645bcca98b873d479997432ba9fd5ab66741014bc12f2062f57bee8658a56

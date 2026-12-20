@@ -1,5 +1,5 @@
 summary: A cross-platform audio library
 webpage: https://www.xiph.org/ao
 version: 1.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libao-1.2.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: d81de757be3fda0cdbb4aac99b6cf97b69e255a201a0a4338e89ed475860bf1f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libao-1.2.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: 49131d7fdd71a55d55abe6aa77a539aca8b8f43a31995b86c36c6dcb8b955fc4

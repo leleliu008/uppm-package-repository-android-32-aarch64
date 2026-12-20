@@ -1,5 +1,5 @@
 summary: A collection of tools for glib
 webpage: https://developer.gnome.org/glib
 version: 2.90.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/glib-tools-2.90.2-android-32-arm64-v8a.release.tar.xz
-bin-sha: 105006b9e7ca2240a248a52b929f5fa5becc959bebf9c597d14eca62d1a95da8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/glib-tools-2.90.2-android-32-arm64-v8a.release.tar.xz
+bin-sha: 2d3a3fe7951119f4e9f9abafe66f5803455881b007bbb43a1084f2eab131f21f

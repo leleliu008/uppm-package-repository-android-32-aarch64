@@ -1,5 +1,5 @@
 summary: A secure, fast, compliant, and very flexible web server that has been optimized for high-performance environments
 webpage: https://www.lighttpd.net/
 version: 1.4.85
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/lighttpd-1.4.85-android-32-arm64-v8a.release.tar.xz
-bin-sha: 5e7672d251c2ba55bbfb378c211d4361e25a9be13e60c0a7c0a0b062479ced55
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/lighttpd-1.4.85-android-32-arm64-v8a.release.tar.xz
+bin-sha: 714679f562e881f50ca53b1ae4092ba88dac2947b6ed6b4166ba3e220fe5b8cd

@@ -1,5 +1,5 @@
 summary: Modern and pretty fancy file manager for the terminal
 webpage: https://github.com/yorukot/superfile
 version: 1.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/superfile-1.6.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 00ae4a93f48d5027bdc8c2684964be1d34d7405202fe6cc32730c3bad9ea2610
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/superfile-1.6.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 7698ba2b9b9d7cf104e3c24a6ce15f2412e66e0f316c56879b817932cdba7783

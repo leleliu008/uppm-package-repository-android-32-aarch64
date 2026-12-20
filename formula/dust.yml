@@ -1,5 +1,5 @@
 summary: A more intuitive version of du(1) in rust
 webpage: https://github.com/bootandy/dust
 version: 1.2.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/dust-1.2.8-android-32-arm64-v8a.release.tar.xz
-bin-sha: aa98bd1e67b86248c20aa59760a79c80ec78650b44709c249be99ce77249b329
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/dust-1.2.8-android-32-arm64-v8a.release.tar.xz
+bin-sha: b0c4d4f690b00447c9585829b6f4d6cce3bba25124d8c9f876985d738ee99373

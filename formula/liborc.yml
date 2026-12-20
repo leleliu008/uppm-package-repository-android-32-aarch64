@@ -1,5 +1,5 @@
 summary: Oil Runtime Compiler (ORC)
 webpage: https://gstreamer.freedesktop.org/projects/orc.html
 version: 0.4.44
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/liborc-0.4.44-android-32-arm64-v8a.release.tar.xz
-bin-sha: 5c6630a27f0348f00072caba8a54150774b21e0ac0c9410d75ce242ec8a133e6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/liborc-0.4.44-android-32-arm64-v8a.release.tar.xz
+bin-sha: 68677bfc2b856f89ab863380dd6b71d10da5cbf4419b2ba815e811c01adfeb25

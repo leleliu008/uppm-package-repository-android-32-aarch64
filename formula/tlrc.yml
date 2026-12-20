@@ -1,5 +1,5 @@
 summary: Official tldr client written in Rust
 webpage: https://github.com/tldr-pages/tlrc
 version: 1.13.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/tlrc-1.13.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 8b2cfc88ab741454065834477e59a66588a1d2f165f3db2c117036bd200d0f5a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/tlrc-1.13.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: b56b51780d95aec3db0036adefa236708f102231d1461d05408224b72f7f23f5

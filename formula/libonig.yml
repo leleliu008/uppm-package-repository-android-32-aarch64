@@ -1,5 +1,5 @@
 summary: Regular expressions library
 webpage: https://github.com/kkos/oniguruma
 version: 6.9.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libonig-6.9.10-android-32-arm64-v8a.release.tar.xz
-bin-sha: 04f4e2e4f3f0fc73570a3cc39992dd950a027ba303aa37620fb48e88d84830ff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libonig-6.9.10-android-32-arm64-v8a.release.tar.xz
+bin-sha: 99d0c16f57ddbdd3967d29a4b8e21e225f0a9836f1daab54d60e34dc78a51d39

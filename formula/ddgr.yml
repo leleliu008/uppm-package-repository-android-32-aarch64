@@ -1,5 +1,5 @@
 summary: DuckDuckGo from the terminal
 webpage: https://github.com/jarun/ddgr
 version: 2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/ddgr-2.2-android-aarch64.release.tar.xz
-bin-sha: 0682ba28cc90dbf39e42217006e33a9626c576474db80a65cc907a37b4bd0e76
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/ddgr-2.2-android-aarch64.release.tar.xz
+bin-sha: bfd573d64f5aed8f1f51e281cc6188a596d7a40753c60349b4b5ef95c4155ace

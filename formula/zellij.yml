@@ -1,0 +1,5 @@
+summary: Pluggable terminal workspace, with terminal multiplexer as the base feature
+webpage: https://zellij.dev
+version: 0.46.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.2/zellij-0.46.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 7c9c0a397e68d7ca415ab04f7ca2a63609f73bdbbc581fb2f2fe5f8f1075a36b

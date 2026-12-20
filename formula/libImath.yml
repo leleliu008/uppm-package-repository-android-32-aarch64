@@ -1,5 +1,5 @@
 summary: Library of 2D and 3D vector, matrix, and math operations
 webpage: https://www.openexr.com/
 version: 3.2.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libImath-3.2.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 2cb7c8e20b87150201d4e5b4b1ba2eb16cee16a823634363769c426ec5c4585d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libImath-3.2.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: ef69396739e4087adf55554b13a1e7647dd6b1199192dc6b38683d409a6a5c1c

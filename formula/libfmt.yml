@@ -1,5 +1,5 @@
 summary: An open-source C/C++ library for formatting that provides a fast and safe alternative to C stdio and C++ iostreams
 webpage: https://fmt.dev
 version: 12.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libfmt-12.2.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 76841658c706f943f4a72437d54d46aa49a49a7acde11673dc717d4efab75fa4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libfmt-12.2.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 556885d4f566899a2c8acd9bd58f50dd826dd0d2995b933b1eff7dc7e2fab1df

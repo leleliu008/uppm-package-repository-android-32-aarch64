@@ -1,5 +1,5 @@
 summary: Tool for generating GNU Standards-compliant Makefiles
 webpage: https://www.gnu.org/software/automake
 version: 1.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/automake-1.20-android-aarch64.release.tar.xz
-bin-sha: f8c39ae11b4e656e740ffa28c59d41fa5634e1a207b07208f12e865a590c0167
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/automake-1.20-android-aarch64.release.tar.xz
+bin-sha: d7b9d0c330e2a90a483f8efbc1f86bb52e62e7c67c56fdd6eb0f034f17c02937

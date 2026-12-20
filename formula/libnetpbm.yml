@@ -1,5 +1,5 @@
 summary: C library for manipulating Netpbm images
 webpage: http://netpbm.sourceforge.net/
 version: 10.86.51
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libnetpbm-10.86.51-android-32-arm64-v8a.release.tar.xz
-bin-sha: c39d1073309d6e94bdb462cc88a81432747695a92c922ead6d582c585e7007ca
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libnetpbm-10.86.51-android-32-arm64-v8a.release.tar.xz
+bin-sha: e4df5669ef93cbb687eac7a8f9d24c78e608afa399c42dad1000b940f4338850

@@ -1,5 +1,5 @@
 summary: A fast, small, safe, gradually typed embeddable scripting language derived from Lua
 webpage: https://luau-lang.org
-version: 0.748
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/luau-0.748-android-32-arm64-v8a.release.tar.xz
-bin-sha: dff97debf0b25c81e9b0bb8786f79dbba4d107fdb9a8b8b220f7fdeb2c9aeea6
+version: 0.751
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/luau-0.751-android-32-arm64-v8a.release.tar.xz
+bin-sha: 9c098635aa0a0f948caa5d3cf986924bfb8ecffb400b9cff2393caa2ae558cf6

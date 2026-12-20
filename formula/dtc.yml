@@ -1,5 +1,5 @@
 summary: Device tree compiler
 webpage: https://mirrors.edge.kernel.org/
 version: 1.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/dtc-1.8.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: ffae0296111acc6ccb68d51bb0dc644790befe15c768cb3b065b8ea07ea15a27
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/dtc-1.8.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: c51e4e19aec25b5b731adb99c9590bb7e613938e5cdde4e05e9b40592418999e

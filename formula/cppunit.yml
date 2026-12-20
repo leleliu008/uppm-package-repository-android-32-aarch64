@@ -1,5 +1,5 @@
 summary: Unit testing framework for C++
 webpage: https://wiki.freedesktop.org/www/Software/cppunit/
 version: 1.15.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/cppunit-1.15.1-android-32-arm64-v8a.release.tar.xz
-bin-sha: 17704c63aa8d52be8e152120fe5af6147f3feba4ec180a4b2e17d6cf8bcbdf3b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/cppunit-1.15.1-android-32-arm64-v8a.release.tar.xz
+bin-sha: 31dbd48a299354877313e0bac6b33f2713dc0c970cc5aa575029221813609258

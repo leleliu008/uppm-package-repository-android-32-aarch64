@@ -1,5 +1,5 @@
 summary: A better and stronger spiritual successor to BZip2
 webpage: https://github.com/iczelia/bzip3
 version: 1.5.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/bzip3-1.5.5-android-32-arm64-v8a.release.tar.xz
-bin-sha: 096d84e50891c2a0b259d20745bfcc1eca15e71c5a6f780e8b7d7138fe3142ba
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/bzip3-1.5.5-android-32-arm64-v8a.release.tar.xz
+bin-sha: 048d11bba8ef51e9fb8ac103f2c246d476ab31e405376d3b9eeb0aa4d77c344f

@@ -1,5 +1,5 @@
 summary: Helps you navigate your file system faster by learning your habits
 webpage: https://github.com/gsamokovarov/jump
 version: 0.69.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/jump-0.69.0-android-32-arm64-v8a.release.tar.xz
-bin-sha: 8ec2bcedd8b1161dce5ac364901b82dac344379efa64574623d3c14de9e636ff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/jump-0.69.0-android-32-arm64-v8a.release.tar.xz
+bin-sha: b1de22f470c3cd5d1ef8a435f13b67fdc6d1235f1264adbf3933f8d357cf3e6d

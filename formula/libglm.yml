@@ -1,5 +1,5 @@
 summary: C++ mathematics library for graphics software
 webpage: https://glm.g-truc.net/
 version: 1.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.04.1/libglm-1.0.3-android-32-arm64-v8a.release.tar.xz
-bin-sha: 3277858f109180bd5779561e1edac11c1ed0c4eede89866c61b4b4c491e85352
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-32-aarch64/releases/download/2026.12.20.1/libglm-1.0.3-android-32-arm64-v8a.release.tar.xz
+bin-sha: 630e6db62e2f5146148096bf5510ddbcd228c2e9a97a7f7d84603246591142aa
